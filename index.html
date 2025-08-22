@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Geekverse</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-dark text-light">
+    <header class="p-5">
+        <nav class="container d-flex justify-content-between align-items-center">
+            <img src="img/logo.png" class="nav-img" alt="Geekverse Logo" style="width: 150px;">
+            <ul class="nav mt-5">
+                <li class="nav-item"><a class="nav-link text-light" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link text-light" href="#galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link text-light" href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <section id="inicio" class="my-5">
+            <div class="inicio-fundo d-flex justify-content-between align-items-center bg-primary p-4 rounded-3">
+                <div class="esquerda-conteudo">
+                    <h1 class="display-4 text-white">Bem-vindo ao Geekverse</h1>
+                    <p class="text-light">Explore o universo geek com conteúdos de filmes, games, e mais!</p>
+                    <a href="#galeria" class="btn btn-success btn-lg">Explorar</a>
+                </div>
+                <img src="img/fundo2.png" alt="Geek Image" class="img-fluid img-inicio">
+            </div>
+        </section>
+
+        <section id="galeria" class="my-5 pt-6">
+            <h2 class="text-center pt-5">Galeria Geek</h2>
+            <div class="container p-3 mt-3">
+                <div class="row justify-content-md-center">
+                    <div class="col-md-4">
+                        <img src="img/filme.jpeg" class="img-fluid rounded-5" alt="Movie Geek" loading="lazy">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="img/game.webp" class="img-fluid rounded-5" alt="Game Geek" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="bg-dark text-light p-5">
+            <h2 class="text-center">Entre em Contato com o Geekverse</h2>
+            <div class="container d-flex justify-content-center">
+                <div class="col-md-8 col-lg-10 rounded-5 formulario">
+                    <form>
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control" placeholder="Digite seu nome">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="Digite seu email">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control" rows="4" placeholder="Deixe sua mensagem aqui"></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-success btn-lg">Enviar Mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center p-3">
+        <p>Conecte-se com o Geekverse:</p>
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-twitch"></i>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

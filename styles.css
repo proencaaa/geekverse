@@ -1,0 +1,210 @@
+:root {
+    --cor-primaria: #1d1f21;  
+    --cor-secundaria: #29a7d1;  
+    --cor-acento: #8e44ad;  
+    --cor-destaque: #27ae60;  
+    --cor-texto: #ecf0f1;  
+    --cor-botoes: #f39c12;  
+    --cor-botoes-hover: #e67e22;  
+}
+
+body {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1rem;
+}
+
+header {
+    background-color: #111;  
+    padding: 2rem;
+}
+
+nav ul {
+    list-style: none;
+}
+
+.nav-link {
+    color: var(--cor-texto);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--cor-acento);  
+}
+
+.inicio-fundo {
+    background-color: var(--cor-secundaria);
+    background-image: url('img/fundo.avif'); 
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.img-inicio {
+    width: 40%;
+    max-width: 400px;
+    transition: transform 0.3s ease;
+}
+
+.img-inicio:hover {
+    transform: scale(1.05);  
+}
+
+.botao-inicio {
+    background-color: var(--cor-acento);
+    color: var(--cor-texto);
+    border-radius: 30px;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    transition: background-color 0.3s ease;
+}
+
+.botao-inicio:hover {
+    background-color: var(--cor-destaque);  
+}
+
+h1, h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.5rem;
+    color: var(--cor-texto);
+    text-shadow: 3px 3px var(--cor-secundaria);
+}
+
+#tropicalia {
+    background-color: #222;
+    padding: 3rem 0;
+    text-align: center;
+}
+
+#tropicalia .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#galeria {
+    background-color: #333;
+    padding: 2rem 0;
+}
+
+#galeria .row {
+    margin-bottom: 2rem;
+}
+
+.galeria-img {
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.galeria-img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+.formulario {
+    background-color: var(--cor-primaria);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.formulario label {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.form-control {
+    background-color: #444;
+    border: 2px solid #555;
+    color: var(--cor-texto);
+    border-radius: 10px;
+}
+
+.form-control:focus {
+    border-color: var(--cor-acento);
+}
+
+.formulario button {
+    background-color: var(--cor-destaque);
+    color: var(--cor-texto);
+    border: none;
+    border-radius: 30px;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    transition: background-color 0.3s ease;
+}
+
+.formulario button:hover {
+    background-color: var(--cor-acento);
+}
+
+footer {
+    background-color: #222;
+    color: var(--cor-texto);
+    padding: 1.5rem;
+    font-family: 'Orbitron', sans-serif;
+}
+
+footer i {
+    color: var(--cor-acento);
+    font-size: 1.5rem;
+    margin: 0 1rem;
+    cursor: pointer;
+}
+
+footer i:hover {
+    color: var(--cor-destaque);
+}
+
+.menu-acessibilidade {
+    position: fixed;
+    top: 2rem;
+    right: 20px;
+    z-index: 1000;
+}
+
+.rotacao-botao {
+    transform: rotate(-90deg);
+    transform-origin: right center;
+    background-color: var(--cor-acento);
+    color: var(--cor-texto);
+}
+
+.opcoes-acessibilidade {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--cor-primaria);
+    border-radius: 10px;
+    padding: 1rem;
+}
+
+.opcoes-acessibilidade button {
+    margin-bottom: 5px;
+    background-color: var(--cor-acento);
+    color: var(--cor-texto);
+    border: none;
+    padding: 0.5rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.opcoes-acessibilidade button:hover {
+    background-color: var(--cor-destaque);
+}
+
+.nav-img {
+    width: 150px; 
+    height: auto; 
+}
+
